@@ -10,5 +10,5 @@ Supported currencies
 Supported languages
 - English
 
-
+### Documentation is not yet available. Please check back later.
 
